@@ -3,7 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>bundleid</key>
-	<string>com.alfredapp.andrew.gettingstarted.scriptfilteroutput</string>
+	<string>im.glyph.and.this.is.alfred.select-sender</string>
+	<key>category</key>
+	<string>Internet</string>
 	<key>connections</key>
 	<dict>
 		<key>50B0CD10-4D52-4898-9C05-DD3A34A829C3</key>
@@ -21,13 +23,13 @@
 		</array>
 	</dict>
 	<key>createdby</key>
-	<string>Andrew Pepperrell</string>
+	<string>Glyph</string>
 	<key>description</key>
-	<string>Alfred's script filter object is extremely powerful, and gives you control over the results displayed in Alfred</string>
+	<string>Select a sender for Mail.app's frontmost draft</string>
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
-	<string>Script Filter - Getting Started</string>
+	<string>Select Sender</string>
 	<key>objects</key>
 	<array>
 		<dict>
@@ -56,7 +58,7 @@
 				<key>queuemode</key>
 				<integer>1</integer>
 				<key>runningsubtext</key>
-				<string></string>
+				<string>Loading Python…</string>
 				<key>script</key>
 				<string>#
 # Alfred Script Filter JSON format
@@ -136,9 +138,9 @@ EOB</string>
 				<key>scriptfile</key>
 				<string>list_senders.py</string>
 				<key>subtext</key>
-				<string>Generate results into Alfred from JSON</string>
+				<string>Allow nice alfred UI for selecting email sender.</string>
 				<key>title</key>
-				<string>Script Filter JSON format</string>
+				<string>Select Email Sender</string>
 				<key>type</key>
 				<integer>8</integer>
 				<key>withspace</key>
@@ -176,11 +178,7 @@ EOB</string>
 		</dict>
 	</array>
 	<key>readme</key>
-	<string>Alfred's Script Filter object is extremely powerful, and gives you control over the results displayed in Alfred.
-
-Alfred 3 now supports JSON, which is the recommended format. XML is also supported for legacy Alfred 2 workflows, and has been updated to include the new features.
-
-A new option now exists for Script Filters, "Alfred filters results". This allows you to return a whole list of results, let Alfred do the subsequent filtering with extreme performance. When this option is selected, your script will be called once with no argument.</string>
+	<string>Select a sender by searching via Mail.app's unweildy "From:" menu.</string>
 	<key>uidata</key>
 	<dict>
 		<key>50B0CD10-4D52-4898-9C05-DD3A34A829C3</key>
@@ -188,21 +186,21 @@ A new option now exists for Script Filters, "Alfred filters results". This allow
 			<key>note</key>
 			<string>Alfred 3 now supports JSON as the Script Filter output. This is the recommended output.</string>
 			<key>xpos</key>
-			<integer>70</integer>
+			<integer>60</integer>
 			<key>ypos</key>
-			<integer>50</integer>
+			<integer>60</integer>
 		</dict>
 		<key>9A706F51-0571-4942-959C-491B7D0A1F63</key>
 		<dict>
 			<key>xpos</key>
-			<integer>475</integer>
+			<integer>320</integer>
 			<key>ypos</key>
-			<integer>300</integer>
+			<integer>150</integer>
 		</dict>
 	</dict>
 	<key>version</key>
-	<string>1.0</string>
+	<string>2021.1</string>
 	<key>webaddress</key>
-	<string>https://www.alfredapp.com</string>
+	<string>https://glyph.im/alfred-workflows/</string>
 </dict>
 </plist>
