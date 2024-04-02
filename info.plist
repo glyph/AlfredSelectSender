@@ -48,7 +48,7 @@
 				<key>escaping</key>
 				<integer>127</integer>
 				<key>keyword</key>
-				<string>ss</string>
+				<string>from</string>
 				<key>queuedelaycustom</key>
 				<integer>1</integer>
 				<key>queuedelayimmediatelyinitially</key>
@@ -60,79 +60,7 @@
 				<key>runningsubtext</key>
 				<string>Loading Python…</string>
 				<key>script</key>
-				<string>#
-# Alfred Script Filter JSON format
-#
-# This example demonstrates all fields available for populating results.
-#
-# For an in-depth explanation, use the (?) help button to the bottom left.
-#
-
-cat &lt;&lt; EOB
-{"items": [
-
-	{
-		"uid": "desktop",
-		"type": "file",
-		"title": "Desktop",
-		"subtitle": "~/Desktop",
-		"arg": "~/Desktop",
-		"autocomplete": "Desktop",
-		"icon": {
-			"type": "fileicon",
-			"path": "~/Desktop"
-		}
-	},
-
-	{
-		"valid": false,
-		"uid": "flickr",
-		"title": "Flickr",
-		"icon": {
-			"path": "flickr.png"
-		}
-	},
-
-	{
-		"uid": "image",
-		"type": "file",
-		"title": "My holiday photo",
-		"subtitle": "~/Pictures/My holiday photo.jpg",
-		"autocomplete": "My holiday photo",
-		"icon": {
-			"type": "filetype",
-			"path": "public.jpeg"
-		}
-	},
-
-	{
-		"valid": false,
-		"uid": "alfredapp",
-		"title": "Alfred Website",
-		"subtitle": "https://www.alfredapp.com/",
-		"arg": "alfredapp.com",
-		"autocomplete": "Alfred Website",
-		"quicklookurl": "https://www.alfredapp.com/",
-		"mods": {
-			"alt": {
-				"valid": true,
-				"arg": "alfredapp.com/powerpack",
-				"subtitle": "https://www.alfredapp.com/powerpack/"
-			},
-			"cmd": {
-				"valid": true,
-				"arg": "alfredapp.com/powerpack/buy/",
-				"subtitle": "https://www.alfredapp.com/powerpack/buy/"
-			},
-		},
-		"text": {
-			"copy": "https://www.alfredapp.com/ (text here to copy)",
-			"largetype": "https://www.alfredapp.com/ (text here for large type)"
-		}
-	}
-
-]}
-EOB</string>
+				<string></string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
@@ -186,18 +114,22 @@ EOB</string>
 			<key>note</key>
 			<string>Alfred 3 now supports JSON as the Script Filter output. This is the recommended output.</string>
 			<key>xpos</key>
-			<integer>60</integer>
+			<real>60</real>
 			<key>ypos</key>
-			<integer>60</integer>
+			<real>60</real>
 		</dict>
 		<key>9A706F51-0571-4942-959C-491B7D0A1F63</key>
 		<dict>
 			<key>xpos</key>
-			<integer>320</integer>
+			<real>330</real>
 			<key>ypos</key>
-			<integer>150</integer>
+			<real>95</real>
 		</dict>
 	</dict>
+	<key>userconfigurationconfig</key>
+	<array/>
+	<key>variablesdontexport</key>
+	<array/>
 	<key>version</key>
 	<string>2021.1</string>
 	<key>webaddress</key>

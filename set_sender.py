@@ -1,12 +1,17 @@
-#!/usr/bin/env python3
+#!/Users/glyph/.virtualenvs/MacScripting/bin/python
 
 from common import cached_senders_file, refresh_command
 from appscript import app #, k
 from appscript.reference import CommandError
+from aem.aemsend import EventError
+import sys
 
 se = app("System Events")
 
-import sys
+def debugwrite(s: str) -> None:
+    sys.stderr.write(f"{s}\n")
+    sys.stderr.flush()
+
 # sys.argv[1] will be sender
 
 def notice(title: str, information: str) -> None:
@@ -22,7 +27,8 @@ def notice(title: str, information: str) -> None:
 
 argument = sys.argv[1]
 
-def main():
+def main() -> None:
+    # debugwrite("main waking up")
     try:
         from_button = se.application_processes['Mail'].windows[1].pop_up_buttons['From:']()
     except CommandError:
@@ -40,8 +46,16 @@ def main():
         with open(cached_senders_file, "w") as f:
             json.dump(menu_texts, f)
     else:
-        for item in menu_items:
-            if item.title() == argument:
+        # debugwrite("menu items!")
+        for idx, item in enumerate(menu_items):
+            # debugwrite(f"{idx}: {item}")
+            try:
+                title = item.title()
+            except (EventError, CommandError) as ee:
+                debugwrite(f"ee: {ee}")
+            if title == argument:
                 item.click()
+                # menu is gone, future things will be reference errors
+                return
 
 main()

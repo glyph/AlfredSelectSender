@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/Users/glyph/.virtualenvs/MacScripting/bin/python
 
 import sys
 import os
